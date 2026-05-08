@@ -1,5 +1,7 @@
 Welcome to the Nuclearcraft Neohaul wiki!
 
+For ComputerCraft functions see [here](https://github.com/nathanrreed/Nuclearcraft-Neohaul/blob/main/ComputerCraft.md)
+
 Tips:
 - Install EMI / JEI to see recipes
 - Shift Click on a multiblock too see error message for why it isn't forming in top right corner of the screen
