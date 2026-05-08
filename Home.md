@@ -1,1 +1,5 @@
 Welcome to the Nuclearcraft Neohaul wiki!
+
+Tips:
+- Install EMI / JEI to see recipes
+- Shift Click on a multiblock too see error message for why it isn't forming in top right corner of the screen
